@@ -38,14 +38,6 @@ An end-to-end **HR & Workforce Analytics** dashboard built in **Microsoft Power 
 * **Total Earnings & Deductions:** **Marketing ($12.6M)** and **IT ($12.5M)** generate the highest total departmental earnings, while **IT** sees the highest average deductions (**$5.7K** per employee).
 * **Manager Performance:** Average team performance ratings across managers are tightly clustered between **2.93 (Robert Johnson)** and **3.11 (John Doe)**, showing consistent evaluation standards.
 
----
-
-## Dashboard Previews
-*(Tip: Export each page of your PDF as a PNG image into the `assets/` folder and uncomment the links below)*
-
-* **Page 1 – Executive Overview & Hiring Trends:** `assets/page1_overview.png`
-* **Page 2 – Overtime, Bonuses & Performance Breakdown:** `assets/page2_operations.png`
-* **Page 3 – Compensation, Tenure & Manager Analysis:** `assets/page3_compensation.png`
 
 ---
 
@@ -53,10 +45,3 @@ An end-to-end **HR & Workforce Analytics** dashboard built in **Microsoft Power 
 * **Microsoft Power BI:** Data modeling, interactive visualizations (KPI cards, stacked column charts, donut charts, area charts, and bar charts), and multi-page report layout.
 * **DAX (Data Analysis Expressions):** Custom measures for Total Earnings, Net Salary, Overtime Share %, and departmental averages.
 * **Data Cleaning & Transformation:** Standardized employee records, formatted currency metrics, and categorized performance/tenure dimensions.
-
----
-
-## How to Use
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/your-username/HR-Employee-Analytics-Dashboard.git](https://github.com/your-username/HR-Employee-Analytics-Dashboard.git)
